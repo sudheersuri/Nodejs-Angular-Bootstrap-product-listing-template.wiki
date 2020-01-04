@@ -1,5 +1,7 @@
 Welcome to the Nodejs-Angular-Bootstrap-product-listing-template wiki!
 
+This is a responsive website
+
 Output:![Git project output by sudheer suri](https://i.ibb.co/r7xKcf6/sudheer-suri-limited-writings.png)
 
 basic functionalities:
